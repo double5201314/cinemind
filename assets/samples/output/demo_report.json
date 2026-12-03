@@ -1,0 +1,62 @@
+[
+  {
+    "input": "testdata/plaza_blue_sky.jpg",
+    "style": "teal_orange",
+    "instruction": "白天广场，调成青橙电影感",
+    "status": "success",
+    "result": "samples/output/plaza_blue_sky_cinemind_teal_orange.jpg",
+    "comparison": "samples/output/plaza_blue_sky_cinemind_teal_orange_compare.png",
+    "iterations": 1,
+    "issues": []
+  },
+  {
+    "input": "testdata/plaza_blue_sky.jpg",
+    "style": "cool_blue",
+    "instruction": "白天广场，冷峻蓝调",
+    "status": "success",
+    "result": "samples/output/plaza_blue_sky_cinemind_cool_blue.jpg",
+    "comparison": "samples/output/plaza_blue_sky_cinemind_cool_blue_compare.png",
+    "iterations": 1,
+    "issues": []
+  },
+  {
+    "input": "testdata/cafe_drink.jpg",
+    "style": "vintage",
+    "instruction": "室内饮品，复古胶片感",
+    "status": "success",
+    "result": "samples/output/cafe_drink_cinemind_vintage.jpg",
+    "comparison": "samples/output/cafe_drink_cinemind_vintage_compare.png",
+    "iterations": 1,
+    "issues": []
+  },
+  {
+    "input": "testdata/rooftop_sky.jpg",
+    "style": "moody",
+    "instruction": "多云屋顶，暗调电影感",
+    "status": "success",
+    "result": "samples/output/rooftop_sky_cinemind_moody.jpg",
+    "comparison": "samples/output/rooftop_sky_cinemind_moody_compare.png",
+    "iterations": 1,
+    "issues": []
+  },
+  {
+    "input": "testdata/highway_haze.jpg",
+    "style": "teal_orange",
+    "instruction": "雾霾公路，青橙对比",
+    "status": "success",
+    "result": "samples/output/highway_haze_cinemind_teal_orange.jpg",
+    "comparison": "samples/output/highway_haze_cinemind_teal_orange_compare.png",
+    "iterations": 1,
+    "issues": []
+  },
+  {
+    "input": "testdata/lakeside_sculpture.jpg",
+    "style": "cool_blue",
+    "instruction": "湖畔雕塑，冷峻蓝调",
+    "status": "success",
+    "result": "samples/output/lakeside_sculpture_cinemind_cool_blue.jpg",
+    "comparison": "samples/output/lakeside_sculpture_cinemind_cool_blue_compare.png",
+    "iterations": 1,
+    "issues": []
+  }
+]

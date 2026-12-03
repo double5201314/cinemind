@@ -1,0 +1,21 @@
+{
+  "id": "vintage",
+  "name": "复古胶片风 (Vintage Film)",
+  "description": "暖色倾向、柔和对比、轻微褪色与胶片颗粒。适用：日常、纪实、室内。",
+  "params": {
+    "exposure": 0.06,
+    "contrast": 0.88,
+    "saturation": 0.76,
+    "temperature": 13.0,
+    "shadow_tint": [0.08, 0.04, 0.00],
+    "highlight_tint": [0.11, 0.06, 0.00],
+    "split_tone_strength": 0.8,
+    "vignette": 0.20,
+    "grain": 0.14,
+    "fade": 0.18
+  },
+  "scene_rules": {
+    "portrait": { "preserve_skin_tone": true },
+    "landscape": { "saturation": 0.82 }
+  }
+}

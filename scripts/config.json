@@ -1,0 +1,29 @@
+{
+  "version": "0.1.0",
+  "pipeline": {
+    "max_auto_iterations": 2,
+    "max_dimension": 4096,
+    "output_format": "jpg",
+    "output_quality": 95
+  },
+  "param_limits": {
+    "exposure": [-2.0, 2.0],
+    "contrast": [0.5, 2.0],
+    "saturation": [0.0, 2.0],
+    "temperature": [-20.0, 20.0],
+    "vignette": [0.0, 1.0],
+    "grain": [0.0, 0.3],
+    "fade": [0.0, 0.5],
+    "intensity": [0.0, 1.0],
+    "split_tone_strength": [0.0, 2.0],
+    "highlight_rolloff": [0.0, 1.0],
+    "skin_keep": [0.0, 1.0]
+  },
+  "styles_dir": "styles",
+  "default_style": "teal_orange",
+  "ai_enhancement": {
+    "mode": "auto",
+    "low_light_luminance_threshold": 0.22,
+    "noise_threshold": 0.02
+  }
+}

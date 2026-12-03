@@ -1,0 +1,11 @@
+# CineMind core dependencies (CLI runnable)
+numpy>=1.26
+opencv-python-headless>=4.8
+Pillow>=10.0
+
+# Optional: FastAPI service mode (app/api.py)
+# fastapi>=0.110
+# uvicorn>=0.29
+
+# Optional: AI enhancement models (core/ai_enhancement.py auto-falls back if absent)
+# torch>=2.0

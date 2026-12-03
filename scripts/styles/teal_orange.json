@@ -1,0 +1,21 @@
+{
+  "id": "teal_orange",
+  "name": "青橙电影风 (Teal & Orange)",
+  "description": "阴影偏青蓝、高光偏橙暖，冷暖对比。适用：人像、城市、夜景。",
+  "params": {
+    "exposure": 0.10,
+    "contrast": 1.18,
+    "saturation": 0.85,
+    "temperature": 6.0,
+    "shadow_tint": [0.01, 0.10, 0.17],
+    "highlight_tint": [0.16, 0.08, 0.01],
+    "split_tone_strength": 1.0,
+    "vignette": 0.28,
+    "grain": 0.06,
+    "fade": 0.0
+  },
+  "scene_rules": {
+    "portrait": { "preserve_skin_tone": true, "saturation": 0.86 },
+    "night": { "shadow_tint": [0.00, 0.09, 0.18], "vignette": 0.18 }
+  }
+}
